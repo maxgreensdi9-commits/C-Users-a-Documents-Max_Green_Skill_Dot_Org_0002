@@ -1,0 +1,541 @@
+<!doctype html>
+<html class="no-js" lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title>Beautician Course - Max Green Skill Development</title>
+    <meta name="description" content="Professional Beautician & Cosmetology Training at Max Green Skill Development Institute">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="shortcut icon" type="image/x-icon" href="https://img.icons8.com/color/96/000000/leaf.png">
+
+    <!-- CSS Links -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .beautician-hero {
+            background: linear-gradient(135deg, rgba(233, 30, 99, 0.9), rgba(156, 39, 176, 0.9)), url('https://scontent.fkhi16-2.fna.fbcdn.net/v/t1.6435-9/80106277_103167041196849_4303896988274917376_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=127cfc&_nc_ohc=j4TRfo8iVR8Q7kNvwE0S7d8&_nc_oc=AdkSECUfJLgScjXLAfWDK9QJatW3YikwoMuMvqk3uFwe8Ylf_--oZcEcNCxXwWednD8&_nc_zt=23&_nc_ht=scontent.fkhi16-2.fna&_nc_gid=UrwZ_ZcxU9MCKPhFSTNLJA&oh=00_Afke5CH4OI1xJFKu2Bu4xnJFGgMdaeZYbBAg6F0wpyEVlQ&oe=697707F5');
+            background-size: cover;
+            background-position: center;
+            padding: 120px 0 80px;
+            color: white;
+            text-align: center;
+        }
+
+        .beautician-hero h1 {
+            font-size: 48px;
+            font-weight: 800;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .beautician-hero .subtitle {
+            background: rgba(255,255,255,0.2);
+            padding: 10px 20px;
+            border-radius: 25px;
+            display: inline-block;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        .section-padding {
+            padding: 80px 0;
+        }
+
+        .course-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(233, 30, 99, 0.1);
+            transition: all 0.3s ease;
+            height: 100%;
+        }
+
+        .course-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(233, 30, 99, 0.2);
+        }
+
+        .course-card i {
+            font-size: 48px;
+            color: #E91E63;
+            margin-bottom: 20px;
+        }
+
+        .course-card h3 {
+            color: #9C27B0;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .feature-box {
+            background: linear-gradient(135deg, rgba(233, 30, 99, 0.05), rgba(156, 39, 176, 0.05));
+            border-left: 4px solid #E91E63;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        .feature-box h5 {
+            color: #9C27B0;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .breadcrumb-nav {
+            background: rgba(255,255,255,0.1);
+            padding: 15px 30px;
+            border-radius: 30px;
+            display: inline-block;
+            margin-top: 20px;
+        }
+
+        .breadcrumb-nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        .breadcrumb-nav span {
+            color: white;
+            margin: 0 5px;
+        }
+
+        .image-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin: 40px 0;
+        }
+
+        .gallery-item {
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.05);
+            box-shadow: 0 15px 40px rgba(233, 30, 99, 0.3);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+        }
+
+        .stats-box {
+            background: linear-gradient(135deg, #E91E63, #9C27B0);
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .stats-box h2 {
+            font-size: 48px;
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+
+        .stats-box p {
+            margin: 0;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header id="home">
+        <!-- Header Top -->
+        <div class="header-top">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 col-md-6">
+                        <div class="header-contact-info">
+                            <div class="header-contact">
+                                <i class="fas fa-phone-alt"></i>
+                                <span>+92 333 3900728</span>
+                            </div>
+                            <div class="header-contact">
+                                <i class="fas fa-envelope"></i>
+                                <span>maxgreensdi9@gmail.com</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-md-6">
+                        <div class="header-social-icon-list">
+                            <ul>
+                                <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                                <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                                <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+                                <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+                                <li><a href="#"><i class="fab fa-youtube"></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Header Bottom -->
+        <div class="header-bottom">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-3 col-md-6 col-6">
+                        <div class="logo">
+                            <div class="logo-icon">
+                                <i class="fas fa-leaf"></i>
+                            </div>
+                            <div class="logo-text">
+                                MAX<span>GREEN</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-9 col-md-6 col-6 text-right">
+                        <nav class="main-menu">
+                            <ul>
+                                <li><a href="index.html">Home</a></li>
+                                <li><a href="AboutUs.html">About Us</a></li>
+                                <li><a href="Events.html">Events</a></li>
+                                <li><a href="GreenCourses.html">Green Courses</a></li>
+                                <li><a href="institute.html">Institute</a></li>
+                                <li><a href="beautician.html" class="active">Beautician</a></li>
+                                <li><a href="BBSHRRDB.html">BBSHRRDB</a></li>
+                                <li><a href="maxgreenskillgallery.html">Gallery</a></li>
+                                <li><a href="OurTeam.html">Our Team</a></li>
+                                <li><a href="Partners.html">Partners</a></li>
+                                <li><a href="Contact.html">Contact</a></li>
+                                <li><a href="ApplyNow.html" class="btn-apply">Apply Now</a></li>
+                            </ul>
+                        </nav>
+                        <div class="menu-toggle d-md-none">
+                            <i class="fas fa-bars"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Beautician Hero Section -->
+    <section class="beautician-hero">
+        <div class="container">
+            <div class="subtitle">
+                <i class="fas fa-spa"></i> Professional Beauty Training
+            </div>
+            <h1>Beautician & Cosmetology Course</h1>
+            <p style="font-size: 20px; margin: 20px auto; max-width: 800px;">
+                Master the art of beauty and wellness with our comprehensive beautician training program.
+                Build your career in the thriving beauty industry!
+            </p>
+            <div style="background: rgba(255,255,255,0.15); padding: 20px 30px; border-radius: 15px; margin: 30px auto; max-width: 900px; border: 2px solid rgba(255,255,255,0.3);">
+                <p style="font-size: 18px; margin-bottom: 15px; font-weight: 600;">
+                    <i class="fas fa-hands-helping" style="margin-right: 10px;"></i>
+                    Max Green Skill Development is a Social Welfare Organisation working for Empowerment of Men and Women.
+                </p>
+                <p style="font-size: 22px; margin: 0; font-weight: 700; color: #FFD700;">
+                    <i class="fas fa-graduation-cap" style="margin-right: 10px;"></i>
+                    Admissions are Open for New Phase!
+                </p>
+            </div>
+            <div class="breadcrumb-nav">
+                <a href="index.html"><i class="fas fa-home"></i> Home</a>
+                <span>/</span>
+                <a href="GreenCourses.html">Courses</a>
+                <span>/</span>
+                <span>Beautician</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Course Overview -->
+    <section class="section-padding" style="background: var(--bg-light);">
+        <div class="container">
+            <div class="section-title text-center">
+                <div class="subtitle">Course Details</div>
+                <h2>Professional <span style="color: #E91E63;">Beautician Training</span></h2>
+                <p style="max-width: 700px; margin: 20px auto;">
+                    Our beautician course is designed to provide comprehensive training in all aspects of beauty care,
+                    from basic grooming to advanced cosmetology techniques.
+                </p>
+            </div>
+
+            <div class="row mt-5">
+                <div class="col-lg-4 col-md-6">
+                    <div class="course-card">
+                        <i class="fas fa-cut"></i>
+                        <h3>Hair Styling & Care</h3>
+                        <p>Learn professional hair cutting, styling, coloring, treatments, and the latest trending hairstyles.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="course-card">
+                        <i class="fas fa-hand-sparkles"></i>
+                        <h3>Skin Care & Facials</h3>
+                        <p>Master various facial treatments, skin analysis, cleansing techniques, and skincare routines.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="course-card">
+                        <i class="fas fa-palette"></i>
+                        <h3>Makeup Artistry</h3>
+                        <p>Professional makeup application for bridal, party, editorial, and everyday looks.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="course-card">
+                        <i class="fas fa-spa"></i>
+                        <h3>Spa & Massage</h3>
+                        <p>Relaxation techniques, body massage, aromatherapy, and spa treatments.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="course-card">
+                        <i class="fas fa-hand-holding-heart"></i>
+                        <h3>Nail Art & Manicure</h3>
+                        <p>Complete nail care, manicure, pedicure, nail extensions, and creative nail art designs.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="course-card">
+                        <i class="fas fa-ring"></i>
+                        <h3>Bridal Makeup</h3>
+                        <p>Specialized training in bridal makeup, mehndi application, and complete bridal packages.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Course Features -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <h2 style="color: #9C27B0; font-weight: 700; margin-bottom: 30px;">
+                        <i class="fas fa-star" style="color: #E91E63; margin-right: 10px;"></i>
+                        Course Highlights
+                    </h2>
+
+                    <div class="feature-box">
+                        <h5><i class="fas fa-clock" style="color: #E91E63; margin-right: 10px;"></i>Course Duration</h5>
+                        <p style="margin: 0;">6 Months Comprehensive Training Program</p>
+                    </div>
+
+                    <div class="feature-box">
+                        <h5><i class="fas fa-certificate" style="color: #E91E63; margin-right: 10px;"></i>Certification</h5>
+                        <p style="margin: 0;">Recognized Certificate upon Course Completion</p>
+                    </div>
+
+                    <div class="feature-box">
+                        <h5><i class="fas fa-chalkboard-teacher" style="color: #E91E63; margin-right: 10px;"></i>Expert Trainers</h5>
+                        <p style="margin: 0;">Learn from Industry-Experienced Beauticians</p>
+                    </div>
+
+                    <div class="feature-box">
+                        <h5><i class="fas fa-hands-helping" style="color: #E91E63; margin-right: 10px;"></i>Practical Training</h5>
+                        <p style="margin: 0;">Hands-on Practice with Real Clients</p>
+                    </div>
+
+                    <div class="feature-box">
+                        <h5><i class="fas fa-briefcase" style="color: #E91E63; margin-right: 10px;"></i>Career Support</h5>
+                        <p style="margin: 0;">Job Placement Assistance & Business Guidance</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <div class="stats-box">
+                                <h2>500+</h2>
+                                <p>Students Trained</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="stats-box">
+                                <h2>95%</h2>
+                                <p>Success Rate</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="stats-box">
+                                <h2>10+</h2>
+                                <p>Expert Trainers</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="stats-box">
+                                <h2>100%</h2>
+                                <p>Practical Training</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div style="background: linear-gradient(135deg, rgba(233, 30, 99, 0.1), rgba(156, 39, 176, 0.1)); padding: 30px; border-radius: 15px; margin-top: 20px;">
+                        <h4 style="color: #9C27B0; font-weight: 700; margin-bottom: 20px;">
+                            <i class="fas fa-graduation-cap" style="color: #E91E63; margin-right: 10px;"></i>
+                            What You'll Learn
+                        </h4>
+                        <ul style="line-height: 2; color: var(--text-dark);">
+                            <li><i class="fas fa-check" style="color: #E91E63; margin-right: 10px;"></i>Professional Hair Cutting & Styling</li>
+                            <li><i class="fas fa-check" style="color: #E91E63; margin-right: 10px;"></i>Advanced Makeup Techniques</li>
+                            <li><i class="fas fa-check" style="color: #E91E63; margin-right: 10px;"></i>Skin Care & Facial Treatments</li>
+                            <li><i class="fas fa-check" style="color: #E91E63; margin-right: 10px;"></i>Nail Art & Extensions</li>
+                            <li><i class="fas fa-check" style="color: #E91E63; margin-right: 10px;"></i>Bridal Packages</li>
+                            <li><i class="fas fa-check" style="color: #E91E63; margin-right: 10px;"></i>Salon Management</li>
+                            <li><i class="fas fa-check" style="color: #E91E63; margin-right: 10px;"></i>Client Consultation</li>
+                            <li><i class="fas fa-check" style="color: #E91E63; margin-right: 10px;"></i>Business Setup</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Gallery Section -->
+    <section class="section-padding" style="background: var(--bg-light);">
+        <div class="container">
+            <div class="section-title text-center">
+                <div class="subtitle">Gallery</div>
+                <h2>Our <span style="color: #E91E63;">Beautician Training</span></h2>
+                <p style="max-width: 700px; margin: 20px auto;">
+                    Glimpses from our professional beautician training sessions
+                </p>
+            </div>
+
+            <!-- Beautician Training Gallery -->
+            <div class="image-gallery">
+                <div class="gallery-item">
+                    <img src="https://scontent.fkhi16-2.fna.fbcdn.net/v/t1.6435-9/80106277_103167041196849_4303896988274917376_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=127cfc&_nc_ohc=j4TRfo8iVR8Q7kNvwE0S7d8&_nc_oc=AdkSECUfJLgScjXLAfWDK9QJatW3YikwoMuMvqk3uFwe8Ylf_--oZcEcNCxXwWednD8&_nc_zt=23&_nc_ht=scontent.fkhi16-2.fna&_nc_gid=UrwZ_ZcxU9MCKPhFSTNLJA&oh=00_Afke5CH4OI1xJFKu2Bu4xnJFGgMdaeZYbBAg6F0wpyEVlQ&oe=697707F5" alt="Max Green Beautician Training">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://scontent.fkhi16-2.fna.fbcdn.net/v/t1.6435-9/80106277_103167041196849_4303896988274917376_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=127cfc&_nc_ohc=j4TRfo8iVR8Q7kNvwE0S7d8&_nc_oc=AdkSECUfJLgScjXLAfWDK9QJatW3YikwoMuMvqk3uFwe8Ylf_--oZcEcNCxXwWednD8&_nc_zt=23&_nc_ht=scontent.fkhi16-2.fna&_nc_gid=UrwZ_ZcxU9MCKPhFSTNLJA&oh=00_Afke5CH4OI1xJFKu2Bu4xnJFGgMdaeZYbBAg6F0wpyEVlQ&oe=697707F5" alt="Professional Beauty Training at MGSDO">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://scontent.fkhi16-2.fna.fbcdn.net/v/t1.6435-9/80106277_103167041196849_4303896988274917376_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=127cfc&_nc_ohc=j4TRfo8iVR8Q7kNvwE0S7d8&_nc_oc=AdkSECUfJLgScjXLAfWDK9QJatW3YikwoMuMvqk3uFwe8Ylf_--oZcEcNCxXwWednD8&_nc_zt=23&_nc_ht=scontent.fkhi16-2.fna&_nc_gid=UrwZ_ZcxU9MCKPhFSTNLJA&oh=00_Afke5CH4OI1xJFKu2Bu4xnJFGgMdaeZYbBAg6F0wpyEVlQ&oe=697707F5" alt="Beautician Course at Max Green Institute">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="section-padding" style="background: linear-gradient(135deg, #E91E63, #9C27B0); color: white;">
+        <div class="container text-center">
+            <h2 style="font-size: 42px; font-weight: 800; margin-bottom: 20px;">Ready to Start Your Beauty Career?</h2>
+            <p style="font-size: 20px; margin-bottom: 30px; max-width: 700px; margin-left: auto; margin-right: auto;">
+                Join our professional beautician course and transform your passion into a successful career!
+            </p>
+            <a href="ApplyNow.html" class="btn btn-light btn-lg" style="padding: 15px 40px; font-size: 18px; font-weight: 600; border-radius: 30px;">
+                <i class="fas fa-edit" style="margin-right: 10px;"></i>Apply Now
+            </a>
+            <a href="Contact.html" class="btn btn-outline-light btn-lg ml-3" style="padding: 15px 40px; font-size: 18px; font-weight: 600; border-radius: 30px; border: 2px solid white;">
+                <i class="fas fa-phone-alt" style="margin-right: 10px;"></i>Contact Us
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="footer-widget">
+                        <div class="footer-logo">
+                            <div class="footer-logo-icon">
+                                <i class="fas fa-leaf"></i>
+                            </div>
+                            <div class="footer-logo-text">
+                                MAX<span>GREEN</span>
+                            </div>
+                        </div>
+                        <p class="footer-about">Established in 2010, MGSDO is dedicated to empowering communities through education, skill development, and social welfare initiatives across Pakistan.</p>
+                        <div class="footer-social">
+                            <a href="#" class="mr-3"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="mr-3"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="mr-3"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="mr-3"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <div class="footer-widget">
+                        <h3>Quick Links</h3>
+                        <div class="footer-links">
+                            <ul>
+                                <li><a href="AboutUs.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                                <li><a href="GreenCourses.html"><i class="fas fa-chevron-right"></i> Education Programs</a></li>
+                                <li><a href="institute.html"><i class="fas fa-chevron-right"></i> Skill Development</a></li>
+                                <li><a href="OurTeam.html"><i class="fas fa-chevron-right"></i> Our Team</a></li>
+                                <li><a href="Events.html"><i class="fas fa-chevron-right"></i> Events</a></li>
+                                <li><a href="Contact.html"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <div class="footer-widget">
+                        <h3>Address</h3>
+                        <div class="footer-contact">
+                            <p style="font-size: 14px; line-height: 1.8;"><i class="fas fa-map-marker-alt"></i> Shaheed Makhdoom Bilawal Society<br>Near Sachal Goth & Safoora Chowrangi<br>Ghazi Goth, Karachi, 75300<br>Sindh, Pakistan</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <div class="footer-widget">
+                        <h3>Contact</h3>
+                        <div class="footer-contact">
+                            <p style="font-weight: 600; margin-bottom: 10px;">Sir Munsif Lashari</p>
+                            <p style="font-size: 14px;"><i class="fas fa-phone-alt"></i> +92 333 3900728</p>
+                            <p style="font-size: 14px;"><i class="fas fa-phone-alt"></i> +92 370 3926106</p>
+                            <p style="font-size: 14px;"><i class="fas fa-envelope"></i> maxgreensdi9@gmail.com</p>
+                            <p style="font-size: 14px;"><i class="fas fa-envelope"></i> info@maxgreenskills.org</p>
+                            <p style="font-size: 14px; margin-top: 15px;"><i class="fas fa-clock"></i> <strong>Office Hours:</strong><br>Monday – Saturday<br>8:00 AM – 2:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="footer-widget">
+                        <h3>Certifications</h3>
+                        <p style="font-size: 13px; line-height: 1.8; margin-bottom: 10px;"><strong>Registered & Certified With:</strong></p>
+                        <p style="font-size: 12px; line-height: 1.8;">
+                            STEVTA (2015)<br>
+                            Trade Testing Board (2015)<br>
+                            ACCP (2019)<br>
+                            FBR (2015)<br>
+                            SRB (2024)
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="copyright">
+                <p>&copy; 2026 Max Green Skill Development Organization (MGSDO). All Rights Reserved.</p>
+                <div style="margin-top: 20px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.1);">
+                    <p style="font-size: 14px; margin-bottom: 10px;"><strong>Making Professional Websites - Contact Us</strong></p>
+                    <p style="font-size: 13px; margin-bottom: 5px;">Powered by <strong>Junaid Ul Haque Sheikh</strong> - MERN Full Stack Developer</p>
+                    <p style="font-size: 13px; margin-bottom: 5px;"><i class="fab fa-whatsapp"></i> WhatsApp Support:</p>
+                    <p style="font-size: 12px; line-height: 1.8;">
+                        +92 335 9033554 | +92 334 3046525 | +92 332 3605926 | +92 332 0213589 | +92 337 2135310 | +92 336 8068664
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

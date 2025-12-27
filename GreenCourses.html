@@ -1,0 +1,507 @@
+<!doctype html>
+<html class="no-js" lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title>Green Courses - Max Green Skill Development</title>
+    <meta name="description" content="Comprehensive green skill development courses for sustainable careers">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="shortcut icon" type="image/x-icon" href="https://img.icons8.com/color/96/000000/leaf.png">
+    
+    <!-- CSS Links -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    
+    <style>
+        .page-header {
+            background: linear-gradient(rgba(27, 94, 32, 0.9), rgba(46, 125, 50, 0.9)), url('https://images.unsplash.com/photo-1466611653911-95081537e5b7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 120px 0 80px;
+            text-align: center;
+        }
+        
+        .page-header h1 {
+            font-size: 48px;
+            font-weight: 800;
+            margin-bottom: 20px;
+        }
+        
+        .courses-section {
+            padding: 100px 0;
+        }
+        
+        .course-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(46, 125, 50, 0.08);
+            transition: all 0.4s ease;
+            margin-bottom: 30px;
+            height: 100%;
+        }
+        
+        .course-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(46, 125, 50, 0.15);
+        }
+        
+        .course-img {
+            height: 200px;
+            overflow: hidden;
+        }
+        
+        .course-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        
+        .course-card:hover .course-img img {
+            transform: scale(1.1);
+        }
+        
+        .course-content {
+            padding: 25px;
+        }
+        
+        .course-category {
+            display: inline-block;
+            background: rgba(76, 175, 80, 0.1);
+            color: var(--primary-green);
+            padding: 5px 15px;
+            border-radius: 50px;
+            font-size: 12px;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+        
+        .course-title {
+            color: var(--dark-green);
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 15px;
+            line-height: 1.4;
+        }
+        
+        .course-meta {
+            display: flex;
+            justify-content: space-between;
+            color: var(--text-light);
+            font-size: 14px;
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+        }
+        
+        .course-meta i {
+            color: var(--primary-green);
+            margin-right: 5px;
+        }
+        
+        .course-price {
+            color: var(--accent-color);
+            font-weight: 700;
+            font-size: 24px;
+            margin: 15px 0;
+        }
+        
+        .categories-section {
+            padding: 80px 0;
+            background: var(--bg-light);
+        }
+        
+        .category-card {
+            background: white;
+            padding: 40px 30px;
+            border-radius: 15px;
+            text-align: center;
+            transition: all 0.3s ease;
+            height: 100%;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        
+        .category-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(46, 125, 50, 0.1);
+        }
+        
+        .category-card i {
+            font-size: 50px;
+            color: var(--primary-green);
+            margin-bottom: 20px;
+        }
+        
+        .category-card h4 {
+            color: var(--dark-green);
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header id="home">
+        <!-- Header Top -->
+        <div class="header-top">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 col-md-6">
+                        <div class="header-contact-info">
+                            <div class="header-contact">
+                                <i class="fas fa-phone-alt"></i>
+                                <span>+92 333 3900728</span>
+                            </div>
+                            <div class="header-contact">
+                                <i class="fas fa-envelope"></i>
+                                <span>maxgreensdi9@gmail.com</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-md-6">
+                        <div class="header-social-icon-list">
+                            <ul>
+                                <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                                <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                                <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+                                <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+                                <li><a href="#"><i class="fab fa-youtube"></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Header Bottom -->
+        <div class="header-bottom">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-3 col-md-6 col-6">
+                        <div class="logo">
+                            <div class="logo-icon">
+                                <i class="fas fa-leaf"></i>
+                            </div>
+                            <div class="logo-text">
+                                MAX<span>GREEN</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-9 col-md-6 col-6 text-right">
+                        <nav class="main-menu">
+                            <ul>
+                                <li><a href="index.html">Home</a></li>
+                                <li><a href="AboutUs.html">About Us</a></li>
+                                <li><a href="Events.html">Events</a></li>
+                                <li><a href="GreenCourses.html" class="active">Green Courses</a></li>
+                                <li><a href="institute.html">Institute</a></li>
+                                <li><a href="beautician.html">Beautician</a></li>
+                                <li><a href="BBSHRRDB.html">BBSHRRDB</a></li>
+                                <li><a href="maxgreenskillgallery.html">Gallery</a></li>
+                                <li><a href="OurTeam.html">Our Team</a></li>
+                                <li><a href="Partners.html">Partners</a></li>
+                                <li><a href="Contact.html">Contact</a></li>
+                                <li><a href="ApplyNow.html" class="btn-apply">Apply Now</a></li>
+                            </ul>
+                        </nav>
+                        <div class="menu-toggle d-md-none">
+                            <i class="fas fa-bars"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Green Courses</h1>
+            <p>Comprehensive training programs designed for the sustainable economy</p>
+        </div>
+    </section>
+
+    <!-- Course Categories -->
+    <section class="categories-section">
+        <div class="container">
+            <div class="section-title">
+                <div class="subtitle">Explore Categories</div>
+                <h2>Green Skill <span>Categories</span></h2>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="category-card">
+                        <i class="fas fa-solar-panel"></i>
+                        <h4>Renewable Energy</h4>
+                        <p>Solar, wind, and alternative energy systems</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="category-card">
+                        <i class="fas fa-seedling"></i>
+                        <h4>Sustainable Agriculture</h4>
+                        <p>Organic farming and permaculture</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="category-card">
+                        <i class="fas fa-building"></i>
+                        <h4>Green Construction</h4>
+                        <p>Eco-friendly building techniques</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="category-card">
+                        <i class="fas fa-recycle"></i>
+                        <h4>Waste Management</h4>
+                        <p>Recycling and waste reduction</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Listing -->
+    <section class="courses-section">
+        <div class="container">
+            <div class="section-title">
+                <div class="subtitle">Featured Programs</div>
+                <h2>Popular <span>Courses</span></h2>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-4 col-md-6">
+                    <div class="course-card">
+                        <div class="course-img">
+                            <img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Solar Energy">
+                        </div>
+                        <div class="course-content">
+                            <div class="course-category">Renewable Energy</div>
+                            <h3 class="course-title">Solar Panel Installation & Maintenance</h3>
+                            <p>Comprehensive training in solar energy systems design, installation, and maintenance for residential and commercial applications.</p>
+                            <div class="course-price">$499</div>
+                            <div class="course-meta">
+                                <span><i class="far fa-clock"></i> 12 Weeks</span>
+                                <span><i class="fas fa-users"></i> Beginner</span>
+                                <span><i class="fas fa-chalkboard-teacher"></i> Online</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="course-card">
+                        <div class="course-img">
+                            <img src="https://images.unsplash.com/photo-1589923186741-7d1d6ccee3c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Organic Farming">
+                        </div>
+                        <div class="course-content">
+                            <div class="course-category">Sustainable Agriculture</div>
+                            <h3 class="course-title">Organic Farming & Permaculture</h3>
+                            <p>Learn sustainable farming techniques, organic certification, permaculture design, and eco-friendly pest management.</p>
+                            <div class="course-price">$399</div>
+                            <div class="course-meta">
+                                <span><i class="far fa-clock"></i> 16 Weeks</span>
+                                <span><i class="fas fa-users"></i> Intermediate</span>
+                                <span><i class="fas fa-chalkboard-teacher"></i> Hybrid</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="course-card">
+                        <div class="course-img">
+                            <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Green Building">
+                        </div>
+                        <div class="course-content">
+                            <div class="course-category">Green Construction</div>
+                            <h3 class="course-title">Green Building & Sustainable Architecture</h3>
+                            <p>Training in energy-efficient building design, sustainable materials, and LEED certification standards.</p>
+                            <div class="course-price">$599</div>
+                            <div class="course-meta">
+                                <span><i class="far fa-clock"></i> 20 Weeks</span>
+                                <span><i class="fas fa-users"></i> Advanced</span>
+                                <span><i class="fas fa-chalkboard-teacher"></i> On-site</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="course-card">
+                        <div class="course-img">
+                            <img src="https://images.unsplash.com/photo-1611273426858-450d8e3c9fce?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Waste Management">
+                        </div>
+                        <div class="course-content">
+                            <div class="course-category">Waste Management</div>
+                            <h3 class="course-title">Advanced Recycling & Waste Reduction</h3>
+                            <p>Comprehensive training in modern waste management techniques, recycling processes, and circular economy principles.</p>
+                            <div class="course-price">$349</div>
+                            <div class="course-meta">
+                                <span><i class="far fa-clock"></i> 10 Weeks</span>
+                                <span><i class="fas fa-users"></i> Beginner</span>
+                                <span><i class="fas fa-chalkboard-teacher"></i> Online</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="course-card">
+                        <div class="course-img">
+                            <img src="https://scontent.fkhi16-2.fna.fbcdn.net/v/t1.6435-9/80106277_103167041196849_4303896988274917376_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=127cfc&_nc_ohc=j4TRfo8iVR8Q7kNvwE0S7d8&_nc_oc=AdkSECUfJLgScjXLAfWDK9QJatW3YikwoMuMvqk3uFwe8Ylf_--oZcEcNCxXwWednD8&_nc_zt=23&_nc_ht=scontent.fkhi16-2.fna&_nc_gid=UrwZ_ZcxU9MCKPhFSTNLJA&oh=00_Afke5CH4OI1xJFKu2Bu4xnJFGgMdaeZYbBAg6F0wpyEVlQ&oe=697707F5" alt="Beautician Training">
+                        </div>
+                        <div class="course-content">
+                            <div class="course-category" style="background: linear-gradient(135deg, #E91E63, #9C27B0); color: white;">Skill Development</div>
+                            <h3 class="course-title">Professional Beautician & Cosmetology</h3>
+                            <p>Comprehensive beautician training in hair styling, makeup, skin care, nail art, bridal packages, and salon management.</p>
+                            <div class="course-price">Contact for Details</div>
+                            <div class="course-meta">
+                                <span><i class="far fa-clock"></i> 6 Months</span>
+                                <span><i class="fas fa-users"></i> All Levels</span>
+                                <span><i class="fas fa-chalkboard-teacher"></i> On-site</span>
+                            </div>
+                            <a href="beautician.html" class="btn btn-primary mt-3" style="background: linear-gradient(135deg, #E91E63, #9C27B0); border: none; width: 100%;">
+                                <i class="fas fa-arrow-right"></i> View Course Details
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="course-card">
+                        <div class="course-img">
+                            <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Water Conservation">
+                        </div>
+                        <div class="course-content">
+                            <div class="course-category">Water Management</div>
+                            <h3 class="course-title">Water Conservation & Management</h3>
+                            <p>Learn efficient water use techniques, rainwater harvesting, greywater systems, and sustainable water management.</p>
+                            <div class="course-price">$429</div>
+                            <div class="course-meta">
+                                <span><i class="far fa-clock"></i> 14 Weeks</span>
+                                <span><i class="fas fa-users"></i> Intermediate</span>
+                                <span><i class="fas fa-chalkboard-teacher"></i> Hybrid</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="course-card">
+                        <div class="course-img">
+                            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Wind Energy">
+                        </div>
+                        <div class="course-content">
+                            <div class="course-category">Renewable Energy</div>
+                            <h3 class="course-title">Wind Energy Technology</h3>
+                            <p>Comprehensive course on wind turbine technology, installation, maintenance, and wind farm management.</p>
+                            <div class="course-price">$549</div>
+                            <div class="course-meta">
+                                <span><i class="far fa-clock"></i> 18 Weeks</span>
+                                <span><i class="fas fa-users"></i> Advanced</span>
+                                <span><i class="fas fa-chalkboard-teacher"></i> On-site</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5">
+                <a href="ApplyNow.html" class="btn-primary">Apply Now <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6">
+                    <div class="footer-widget">
+                        <div class="footer-logo">
+                            <div class="footer-logo-icon">
+                                <i class="fas fa-leaf"></i>
+                            </div>
+                            <div class="footer-logo-text">
+                                MAX<span>GREEN</span>
+                            </div>
+                        </div>
+                        <p class="footer-about">Max Green Skill Development Organization is committed to building a sustainable future through comprehensive green skill training.</p>
+                        <div class="footer-social">
+                            <a href="#" class="mr-3"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="mr-3"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="mr-3"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="mr-3"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-6">
+                    <div class="footer-widget">
+                        <h3>Quick Links</h3>
+                        <div class="footer-links">
+                            <ul>
+                                <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                                <li><a href="AboutUs.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                                <li><a href="Events.html"><i class="fas fa-chevron-right"></i> Events</a></li>
+                                <li><a href="GreenCourses.html"><i class="fas fa-chevron-right"></i> Courses</a></li>
+                                <li><a href="institute.html"><i class="fas fa-chevron-right"></i> Institute</a></li>
+                                <li><a href="OurTeam.html"><i class="fas fa-chevron-right"></i> Our Team</a></li>
+                                <li><a href="Contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-widget">
+                        <h3>Our Programs</h3>
+                        <div class="footer-links">
+                            <ul>
+                                <li><a href="GreenCourses.html"><i class="fas fa-chevron-right"></i> Renewable Energy</a></li>
+                                <li><a href="GreenCourses.html"><i class="fas fa-chevron-right"></i> Sustainable Agriculture</a></li>
+                                <li><a href="GreenCourses.html"><i class="fas fa-chevron-right"></i> Green Construction</a></li>
+                                <li><a href="institute.html"><i class="fas fa-chevron-right"></i> Computer Classes</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-widget">
+                        <h3>Contact Us</h3>
+                        <div class="footer-contact">
+                            <p><i class="fas fa-map-marker-alt"></i> Karachi, Pakistan</p>
+                            <p><i class="fas fa-phone-alt"></i> +1 (555) 123-4567</p>
+                            <p><i class="fas fa-envelope"></i> info@maxgreenskills.org</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="copyright">
+                <p>&copy; 2026 Max Green Skill Development Organization. All rights reserved.</p>
+                <div style="margin-top: 20px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.1);">
+                    <p style="font-size: 14px; margin-bottom: 10px;"><strong>Making Professional Websites - Contact Us</strong></p>
+                    <p style="font-size: 13px; margin-bottom: 5px;">Powered by <strong>Junaid Ul Haque Sheikh</strong> - MERN Full Stack Developer</p>
+                    <p style="font-size: 13px; margin-bottom: 5px;"><i class="fab fa-whatsapp"></i> WhatsApp Support:</p>
+                    <p style="font-size: 12px; line-height: 1.8;">
+                        +92 335 9033554 | +92 334 3046525 | +92 332 3605926 | +92 332 0213589 | +92 337 2135310 | +92 336 8068664
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

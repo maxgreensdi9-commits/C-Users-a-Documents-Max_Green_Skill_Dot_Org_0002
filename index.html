@@ -1,0 +1,1349 @@
+<!doctype html>
+<html class="no-js" lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title>Max Green - Skill Development Organization</title>
+    <meta name="description" content="Max Green Skill Development Organization - Empowering Green Skills for Sustainable Future">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="shortcut icon" type="image/x-icon" href="https://img.icons8.com/color/96/000000/leaf.png">
+    
+    <!-- CSS Links -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Embedded CSS -->
+    <style>
+        :root {
+            --primary-green: #2E7D32;
+            --primary-green-light: #4CAF50;
+            --primary-green-dark: #1B5E20;
+            --secondary-blue: #2196F3;
+            --secondary-blue-light: #42A5F5;
+            --accent-yellow: #FFC107;
+            --accent-orange: #FF9800;
+            --accent-purple: #7B1FA2;
+            --text-dark: #333333;
+            --text-light: #666666;
+            --text-lighter: #888888;
+            --background-light: #F9F9F9;
+            --white: #FFFFFF;
+            --gray-light: #F5F5F5;
+            --gray-medium: #E0E0E0;
+            --shadow-light: 0 5px 15px rgba(0, 0, 0, 0.05);
+            --shadow-medium: 0 10px 30px rgba(0, 0, 0, 0.1);
+            --shadow-dark: 0 15px 40px rgba(0, 0, 0, 0.15);
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: var(--text-dark);
+            line-height: 1.6;
+            background-color: var(--background-light);
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-weight: 700;
+            line-height: 1.3;
+            margin-bottom: 1rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition);
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        .btn-primary, .btn-secondary, .btn-apply {
+            display: inline-block;
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-weight: 600;
+            text-align: center;
+            cursor: pointer;
+            transition: var(--transition);
+            border: none;
+            font-size: 16px;
+        }
+
+        .btn-primary {
+            background-color: var(--primary-green);
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--primary-green-dark);
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-medium);
+            color: var(--white);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--primary-green);
+            border: 2px solid var(--primary-green);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--primary-green);
+            color: var(--white);
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-medium);
+        }
+
+        .btn-apply {
+            background-color: var(--accent-yellow);
+            color: var(--text-dark);
+            padding: 10px 25px;
+        }
+
+        .btn-apply:hover {
+            background-color: var(--accent-orange);
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-medium);
+            color: var(--text-dark);
+        }
+
+        /* Header Styles */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background-color: var(--white);
+            box-shadow: var(--shadow-light);
+        }
+
+        .header-top {
+            background-color: var(--primary-green-dark);
+            color: var(--white);
+            padding: 8px 0;
+            font-size: 14px;
+        }
+
+        .header-contact-info {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .header-contact {
+            display: flex;
+            align-items: center;
+            margin-right: 25px;
+        }
+
+        .header-contact i {
+            margin-right: 8px;
+            font-size: 14px;
+        }
+
+        .header-social-icon-list ul {
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .header-social-icon-list li {
+            margin-left: 15px;
+        }
+
+        .header-social-icon-list a {
+            color: var(--white);
+            font-size: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+
+        .header-social-icon-list a:hover {
+            background-color: var(--primary-green-light);
+            transform: translateY(-3px);
+        }
+
+        .header-bottom {
+            padding: 15px 0;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-icon {
+            background-color: var(--primary-green);
+            color: var(--white);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            font-size: 24px;
+        }
+
+        .logo-text {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--primary-green);
+        }
+
+        .logo-text span {
+            color: var(--primary-green-dark);
+        }
+
+        .main-menu ul {
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+        }
+
+        .main-menu li {
+            margin-left: 25px;
+        }
+
+        .main-menu a {
+            font-weight: 600;
+            color: var(--text-dark);
+            position: relative;
+            padding: 5px 0;
+        }
+
+        .main-menu a:hover {
+            color: var(--primary-green);
+        }
+
+        .main-menu a:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--primary-green);
+            transition: var(--transition);
+        }
+
+        .main-menu a:hover:after {
+            width: 100%;
+        }
+
+        .menu-toggle {
+            font-size: 24px;
+            cursor: pointer;
+            color: var(--primary-green);
+            display: none;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            padding: 180px 0 100px;
+            background: linear-gradient(135deg, rgba(46, 125, 50, 0.05) 0%, rgba(76, 175, 80, 0.05) 100%);
+            margin-top: 70px;
+        }
+
+        .hero-content {
+            max-width: 600px;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            background-color: var(--primary-green-light);
+            color: var(--white);
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-weight: 600;
+            margin-bottom: 25px;
+            font-size: 14px;
+        }
+
+        .hero-badge i {
+            font-size: 16px;
+        }
+
+        .hero-content h1 {
+            font-size: 3.2rem;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .highlight {
+            color: var(--primary-green);
+            position: relative;
+        }
+
+        .highlight:after {
+            content: '';
+            position: absolute;
+            bottom: 5px;
+            left: 0;
+            width: 100%;
+            height: 8px;
+            background-color: rgba(76, 175, 80, 0.2);
+            z-index: -1;
+        }
+
+        .hero-content p {
+            font-size: 18px;
+            color: var(--text-light);
+            margin-bottom: 30px;
+            max-width: 500px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .hero-image img {
+            border-radius: 15px;
+            transform: perspective(1000px) rotateY(-5deg);
+            transition: var(--transition);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+
+        .hero-image img:hover {
+            transform: perspective(1000px) rotateY(0deg);
+        }
+
+        /* Milestone Banner */
+        .milestone-banner {
+            background: linear-gradient(135deg, var(--primary-green) 0%, var(--primary-green-dark) 100%);
+            color: var(--white);
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        .milestone-banner h3 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        .milestone-banner p {
+            font-size: 18px;
+            margin-bottom: 20px;
+            opacity: 0.9;
+        }
+
+        .milestone-banner .btn-primary {
+            background-color: var(--white);
+            color: var(--primary-green);
+        }
+
+        .milestone-banner .btn-primary:hover {
+            background-color: var(--gray-light);
+            color: var(--primary-green-dark);
+        }
+
+        /* Features Section */
+        .features-section {
+            padding: 100px 0;
+            background-color: var(--white);
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .subtitle {
+            display: inline-block;
+            color: var(--primary-green);
+            font-weight: 600;
+            font-size: 16px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+            padding: 5px 15px;
+            background-color: rgba(76, 175, 80, 0.1);
+            border-radius: 50px;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+
+        .section-title h2 span {
+            color: var(--primary-green);
+        }
+
+        .section-title p {
+            color: var(--text-light);
+            font-size: 18px;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .feature-card {
+            background-color: var(--white);
+            padding: 40px 30px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: var(--shadow-light);
+            height: 100%;
+            transition: var(--transition);
+            border: 1px solid var(--gray-medium);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-dark);
+            border-color: var(--primary-green-light);
+        }
+
+        .feature-card .icon {
+            width: 80px;
+            height: 80px;
+            background-color: rgba(76, 175, 80, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+            font-size: 36px;
+            color: var(--primary-green);
+        }
+
+        .feature-card h4 {
+            font-size: 22px;
+            margin-bottom: 15px;
+            color: var(--text-dark);
+        }
+
+        .feature-card p {
+            color: var(--text-light);
+            font-size: 16px;
+        }
+
+        /* Event Sections */
+        .human-rights-day-2024, .meaningful-exchange-section, .rozina-seld-section, .disability-inclusion-section {
+            padding: 80px 0;
+        }
+
+        .rounded-lg {
+            border-radius: 15px !important;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary-green-dark);
+            color: var(--white);
+            padding: 70px 0 30px;
+        }
+
+        .footer-widget {
+            margin-bottom: 40px;
+        }
+
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .footer-logo-icon {
+            background-color: var(--white);
+            color: var(--primary-green);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            font-size: 24px;
+        }
+
+        .footer-logo-text {
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--white);
+        }
+
+        .footer-about {
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 25px;
+            line-height: 1.7;
+        }
+
+        .footer-social a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: rgba(255, 255, 255, 0.1);
+            color: var(--white);
+            font-size: 18px;
+            margin-right: 10px;
+        }
+
+        .footer-social a:hover {
+            background-color: var(--primary-green-light);
+            transform: translateY(-3px);
+        }
+
+        .footer-widget h3 {
+            font-size: 22px;
+            margin-bottom: 25px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer-widget h3:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 50px;
+            height: 2px;
+            background-color: var(--primary-green-light);
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.7);
+            display: flex;
+            align-items: center;
+        }
+
+        .footer-links a:hover {
+            color: var(--white);
+            padding-left: 5px;
+        }
+
+        .footer-links i {
+            font-size: 12px;
+            margin-right: 10px;
+            color: var(--primary-green-light);
+        }
+
+        .footer-contact p {
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 15px;
+            display: flex;
+            align-items: flex-start;
+        }
+
+        .footer-contact i {
+            margin-right: 15px;
+            color: var(--primary-green-light);
+            font-size: 18px;
+            min-width: 20px;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            margin-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 14px;
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 991px) {
+            .hero-content h1 {
+                font-size: 2.5rem;
+            }
+            
+            .main-menu {
+                position: fixed;
+                top: 110px;
+                left: -100%;
+                width: 100%;
+                height: calc(100vh - 110px);
+                background-color: var(--white);
+                transition: var(--transition);
+                z-index: 999;
+                overflow-y: auto;
+                padding: 30px;
+                box-shadow: var(--shadow-medium);
+            }
+            
+            .main-menu.active {
+                left: 0;
+            }
+            
+            .main-menu ul {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            
+            .main-menu li {
+                margin: 0 0 20px 0;
+                width: 100%;
+            }
+            
+            .main-menu a {
+                display: block;
+                padding: 10px 0;
+                font-size: 18px;
+            }
+            
+            .menu-toggle {
+                display: block;
+            }
+            
+            .header-social-icon-list ul {
+                justify-content: flex-start;
+            }
+            
+            .header-social-icon-list li:first-child {
+                margin-left: 0;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero-section {
+                padding: 150px 0 80px;
+            }
+            
+            .hero-content h1 {
+                font-size: 2rem;
+            }
+            
+            .hero-content p {
+                font-size: 16px;
+            }
+            
+            .section-title h2 {
+                font-size: 2rem;
+            }
+            
+            .hero-buttons {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            
+            .header-contact-info {
+                flex-direction: column;
+            }
+            
+            .header-contact {
+                margin-right: 0;
+                margin-bottom: 10px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .hero-section {
+                padding: 130px 0 60px;
+            }
+            
+            .hero-content h1 {
+                font-size: 1.8rem;
+            }
+            
+            .section-title h2 {
+                font-size: 1.8rem;
+            }
+            
+            .feature-card {
+                padding: 30px 20px;
+            }
+            
+            .btn-primary, .btn-secondary {
+                padding: 10px 25px;
+                font-size: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header id="home">
+        <!-- Header Top -->
+        <div class="header-top">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 col-md-6">
+                        <div class="header-contact-info">
+                            <div class="header-contact">
+                                <i class="fas fa-phone-alt"></i>
+                                <span>+92 333 3900728</span>
+                            </div>
+                            <div class="header-contact">
+                                <i class="fas fa-envelope"></i>
+                                <span>maxgreensdi9@gmail.com</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-md-6">
+                        <div class="header-social-icon-list">
+                            <ul>
+                                <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                                <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                                <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+                                <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+                                <li><a href="#"><i class="fab fa-youtube"></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Header Bottom -->
+        <div class="header-bottom">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-3 col-md-6 col-6">
+                        <div class="logo">
+                            <div class="logo-icon">
+                                <i class="fas fa-leaf"></i>
+                            </div>
+                            <div class="logo-text">
+                                MAX<span>GREEN</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-9 col-md-6 col-6 text-right">
+                        <nav class="main-menu">
+                            <ul>
+                                <li><a href="index.html" class="active">Home</a></li>
+                                <li><a href="AboutUs.html">About Us</a></li>
+                                <li><a href="Events.html">Events</a></li>
+                                <li><a href="GreenCourses.html">Green Courses</a></li>
+                                <li><a href="institute.html">Institute</a></li>
+                                <li><a href="beautician.html">Beautician</a></li>
+                                <li><a href="BBSHRRDB.html">BBSHRRDB</a></li>
+                                <li><a href="maxgreenskillgallery.html">Gallery</a></li>
+                                <li><a href="OurTeam.html">Our Team</a></li>
+                                <li><a href="Partners.html">Partners</a></li>
+                                <li><a href="Contact.html">Contact</a></li>
+                                <li><a href="ApplyNow.html" class="btn-apply">Apply Now</a></li>
+                            </ul>
+                        </nav>
+                        <div class="menu-toggle d-md-none">
+                            <i class="fas fa-bars"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-7">
+                    <div class="hero-content">
+                        <div class="hero-badge">
+                            <i class="fas fa-certificate mr-2"></i>Leading Green Skills Organization
+                        </div>
+                        <h1>Building a <span class="highlight">Sustainable Future</span> Through Green Skill Development</h1>
+                        <p>Empowering individuals with eco-friendly skills for green jobs, sustainable living, and environmental conservation. Join our mission to create a greener tomorrow.</p>
+                        <div class="hero-buttons">
+                            <a href="#courses" class="btn-primary mr-3">
+                                Explore Courses <i class="fas fa-arrow-right"></i>
+                            </a>
+                            <a href="#about" class="btn-secondary">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5">
+                    <div class="hero-image">
+                        <img src="https://scontent.fkhi16-1.fna.fbcdn.net/v/t39.30808-6/602338911_10235007694087554_2268319918593356035_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=127cfc&_nc_ohc=QQrbQ4WRm6AQ7kNvwH82mk7&_nc_oc=AdlHJxt_oKRW6aHXIVk7UQkNreLDI7A8yCA2Iqeio868dw5eFZ6UPpBASBaUy-mkTe4&_nc_zt=23&_nc_ht=scontent.fkhi16-1.fna&_nc_gid=HitNfDOPmGNKN1USOP6iVA&oh=00_AfnRgiVKnkK8zPQTvrLzybZ9aV-EFah9nLpn4cG-tO2kAw&oe=69555DB1" alt="Max Green Skill Development" class="img-fluid rounded">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Max Green Skill Development Institute Info Section -->
+    <section class="milestone-banner" style="background: linear-gradient(135deg, var(--primary-green) 0%, var(--primary-green-dark) 100%); padding: 70px 0;">
+        <div class="container">
+            <h3 style="margin-bottom: 20px; font-weight: 700;">Max Green Skill Development Institute Karachi</h3>
+            <p style="font-size: 16px; margin-bottom: 10px; opacity: 0.95;">Registered with BBSHRRDB Govt of Sindh</p>
+            <div style="max-width: 900px; margin: 30px auto;">
+                <p style="font-size: 18px; margin-bottom: 20px; opacity: 0.95; font-weight: 500;">It is best to learn and earn to spend respectful life.</p>
+                <p style="font-size: 17px; margin-bottom: 18px; opacity: 0.9;">Max Green Skill Development Institute Karachi is trying to empower such people those don't have resoures and chance to avail.</p>
+                <p style="font-size: 17px; margin-bottom: 18px; opacity: 0.9;">Max Green Skill Development Institute Karachi provide Technical Courses with Certificate and Stipends.</p>
+                <p style="font-size: 18px; margin-bottom: 25px; opacity: 0.95; font-weight: 600;">Admission Open in following course.</p>
+            </div>
+
+            <!-- Course Images Gallery -->
+            <div class="row" style="margin-top: 40px; max-width: 1200px; margin-left: auto; margin-right: auto;">
+                <div class="col-md-4 mb-4">
+                    <div style="background: white; padding: 15px; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.2);">
+                        <img src="https://scontent.fkhi16-1.fna.fbcdn.net/v/t1.6435-9/79846616_104298717750348_1486202905122832384_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=833d8c&_nc_ohc=mefHH0GgqgQQ7kNvwFeg9GB&_nc_oc=Adk0VpnQurTzmU_O5arTW2bMRdnVnjQR1841EPBcJFKTc1anhWm-twPkElyHsTVqb8w&_nc_zt=23&_nc_ht=scontent.fkhi16-1.fna&_nc_gid=KuKWu5KFnADDUSyXWezC0g&oh=00_Afm7pDaewhQ2Lhw21HB27aYzARzqxeS8IXMHnKbnajrtEg&oe=6977163B" alt="Max Green Courses" class="img-fluid rounded" style="border-radius: 10px;">
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div style="background: white; padding: 15px; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.2);">
+                        <img src="https://scontent.fkhi16-1.fna.fbcdn.net/v/t1.6435-9/80614846_103831997797020_156306057608560640_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=833d8c&_nc_ohc=ortUqCu4u_MQ7kNvwG9pOiS&_nc_oc=AdlZlpTjHL5nRhR5zLI4Pl2_GmFZ17H-KAXIv_wtAggtJONj4CZtHkrtXuxApCnhLFQ&_nc_zt=23&_nc_ht=scontent.fkhi16-1.fna&_nc_gid=c6Fdeqv5pPa8UtKN6FXnxw&oh=00_AflW0-qLptSCSe-09qbmlPEzFyPwUQpOqV38HNWyImA7Cg&oe=6977315A" alt="Max Green Admission Open" class="img-fluid rounded" style="border-radius: 10px;">
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div style="background: white; padding: 15px; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.2);">
+                        <img src="https://scontent.fkhi16-2.fna.fbcdn.net/v/t1.6435-9/80588446_105769140936639_1049077738079518720_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=833d8c&_nc_ohc=WKi70VsjXowQ7kNvwHqnTl7&_nc_oc=AdnPDxDQUnMLtHSE_E_ihTElFoAthgw8SsNzCmFqKfmMC6c-b7TsMyDmY5MuUARl0Fw&_nc_zt=23&_nc_ht=scontent.fkhi16-2.fna&_nc_gid=orLE8kxS5J529zPQVdJpXw&oh=00_AfkVCmDUChuZ5_Zm3Dy6OPxg3DFe-KMoys8LEMcuLYEb7A&oe=6977270C" alt="Max Green Institute Programs" class="img-fluid rounded" style="border-radius: 10px;">
+                    </div>
+                </div>
+            </div>
+
+            <a href="ApplyNow.html" class="btn-primary" style="margin-top: 30px;">Apply Now for Admission</a>
+        </div>
+    </section>
+
+    <!-- Milestone Achieved Banner -->
+    <section class="milestone-banner" id="about">
+        <div class="container">
+            <h3 style="margin-bottom: 15px; font-weight: 700;">Milestone Achieved 📘✨</h3>
+            <p style="font-size: 18px; margin-bottom: 15px; max-width: 800px; margin-left: auto; margin-right: auto;">Max Green successfully conducted the Final Examination of Package A at Center Soanro Otaque (Morning Shift) under the ALP Non-Formal Education Centers, District Tharparkar.</p>
+            <p style="font-size: 16px; margin-bottom: 10px;">The visit of Mr. Bheemchand Bheel, District Monitoring Officer (NFE), provided valuable encouragement and effective oversight to this important academic activity.</p>
+            <p style="font-size: 14px; opacity: 0.9;">With the continued support of the Directorate of Literacy and Non-Formal Education, Sindh, these centers are creating meaningful learning pathways for out-of-school children, enabling them to learn, grow, and succeed. This final assessment represents a significant step forward in evaluating learning outcomes and strengthening students' confidence toward a brighter and more promising future. 🌱📚</p>
+            <a href="#events" class="btn-primary" style="margin-top: 15px;">Learn More About Our Programs</a>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section" id="courses">
+        <div class="container">
+            <div class="section-title">
+                <div class="subtitle">Why Choose Us</div>
+                <h2>Your Pathway to <span>Green Careers</span></h2>
+                <p>Comprehensive training for the sustainable economy of tomorrow</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="feature-card">
+                        <div class="icon">
+                            <i class="fas fa-chalkboard-teacher"></i>
+                        </div>
+                        <h4>Expert Instructors</h4>
+                        <p>Learn from industry professionals with years of experience in green technologies</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="feature-card">
+                        <div class="icon">
+                            <i class="fas fa-hands-helping"></i>
+                        </div>
+                        <h4>Hands-on Training</h4>
+                        <p>Practical, real-world projects that prepare you for green industry jobs</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="feature-card">
+                        <div class="icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <h4>Career Support</h4>
+                        <p>Job placement assistance and networking with green industry partners</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="feature-card">
+                        <div class="icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h4>Sustainable Focus</h4>
+                        <p>Curriculum designed around sustainable practices and environmental stewardship</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="feature-card">
+                        <div class="icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h4>Certification</h4>
+                        <p>Industry-recognized certifications that boost your career prospects</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="feature-card">
+                        <div class="icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h4>Community Network</h4>
+                        <p>Join a growing community of green professionals and change-makers</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Human Rights Day 2024 | Tharparkar -->
+    <section class="human-rights-day-2024" id="events" style="background: linear-gradient(135deg, rgba(33, 150, 243, 0.1), rgba(21, 101, 192, 0.1)); padding: 80px 0;">
+        <div class="container">
+            <div class="section-title text-center">
+                <div class="subtitle" style="color: #1976D2;">International Event</div>
+                <h2>Human Rights Day 2024 | <span style="color: #1976D2;">Tharparkar</span> 🌍</h2>
+                <p style="color: #666; font-size: 20px; font-style: italic; margin-top: 15px; max-width: 700px; margin-left: auto; margin-right: auto;">
+                    "Where dignity is nurtured, hope finds its voice."
+                </p>
+            </div>
+
+            <div class="event-content-wrapper" style="background: white; border-radius: 20px; box-shadow: 0 15px 40px rgba(33, 150, 243, 0.15); padding: 60px; margin-top: 50px;">
+                <div class="event-intro" style="margin-bottom: 40px;">
+                    <p style="font-size: 18px; line-height: 1.8; color: var(--text-dark); margin-bottom: 20px;">
+                        On the occasion of International Human Rights Day, <strong>Max Green Skill Development Organisation</strong>, in collaboration with the <strong>Human Rights Department, Government of Sindh</strong>, proudly hosted a meaningful and inspiring event in <strong>District Tharparkar</strong> — a land of resilience, culture, and untold stories.
+                    </p>
+                    <p style="font-size: 17px; line-height: 1.8; color: var(--text-dark);">
+                        The event brought together government representatives, academicians, civil society leaders, and youth stakeholders to reflect on the challenges and opportunities of human rights protection in Sindh, with special focus on rural and marginalized communities.
+                    </p>
+                </div>
+
+                <!-- Empowering Through Education -->
+                <div class="education-section" style="background: linear-gradient(135deg, rgba(76, 175, 80, 0.1), rgba(46, 125, 50, 0.05)); padding: 30px; border-radius: 15px; border-left: 5px solid var(--primary-green); margin-bottom: 40px;">
+                    <h4 style="color: var(--primary-green); font-size: 22px; font-weight: 700; margin-bottom: 20px;">
+                        📚 Empowering Through Education
+                    </h4>
+                    <p style="font-size: 17px; line-height: 1.8; color: var(--text-dark); margin: 0;">
+                        Max Green Skill Development Organisation set up interactive stalls showcasing <strong>Non-Formal Education Programs</strong>, implemented under the supervision of the <strong>Directorate of Literacy & Non-Formal Education, Government of Sindh</strong>, aimed at out-of-school children — because education is the first step toward dignity and rights.
+                    </p>
+                </div>
+
+                <!-- Chief Guest -->
+                <div class="chief-guest" style="background: linear-gradient(135deg, rgba(255, 193, 7, 0.1), rgba(255, 152, 0, 0.05)); padding: 25px; border-radius: 12px; margin-bottom: 35px; text-align: center;">
+                    <p style="font-size: 18px; color: #F57C00; font-weight: 600; margin: 0;">
+                        🎖️ We were deeply honored by the presence of our Chief Guest, <strong>Honorable Rajvir Singh Sodha</strong>, whose heartfelt address emphasized justice, equality, and compassion for every citizen.
+                    </p>
+                </div>
+
+                <!-- Distinguished Guests -->
+                <div class="distinguished-guests" style="margin-bottom: 40px;">
+                    <h4 style="color: #1976D2; font-size: 20px; font-weight: 700; margin-bottom: 25px;">
+                        🤝 Distinguished Guests
+                    </h4>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div style="background: rgba(33, 150, 243, 0.05); padding: 20px; border-radius: 10px; margin-bottom: 15px;">
+                                <p style="font-size: 16px; color: var(--text-dark); margin: 0;">
+                                    <strong>Mr. Khalid A.K. Chachar</strong><br>
+                                    <span style="color: #1976D2;">Secretary Human Rights Department, Government of Sindh</span>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div style="background: rgba(33, 150, 243, 0.05); padding: 20px; border-radius: 10px; margin-bottom: 15px;">
+                                <p style="font-size: 16px; color: var(--text-dark); margin: 0;">
+                                    <strong>Mr. Pertab Shivani, Veerji Kolhi</strong><br>
+                                    <span style="color: #1976D2;">SACM</span>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div style="background: rgba(33, 150, 243, 0.05); padding: 20px; border-radius: 10px; margin-bottom: 15px;">
+                                <p style="font-size: 16px; color: var(--text-dark); margin: 0;">
+                                    <strong>Mr. Abdul Haleem Jagirani</strong><br>
+                                    <span style="color: #1976D2;">Deputy Commissioner Tharparkar (Mithi)</span>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div style="background: rgba(33, 150, 243, 0.05); padding: 20px; border-radius: 10px; margin-bottom: 15px;">
+                                <p style="font-size: 16px; color: var(--text-dark); margin: 0;">
+                                    <strong>Mr. Muhammad Shoaib Memon</strong><br>
+                                    <span style="color: #1976D2;">SSP Tharparkar</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <p style="font-size: 16px; line-height: 1.8; color: var(--text-dark); margin-top: 20px;">
+                        Their insightful speeches highlighted institutional responsibility, protection of vulnerable communities, and the importance of collaborative action.
+                    </p>
+                </div>
+
+                <!-- Youth Initiatives -->
+                <div class="youth-initiatives" style="background: linear-gradient(135deg, rgba(156, 39, 176, 0.1), rgba(123, 31, 162, 0.05)); padding: 25px; border-radius: 12px; margin-bottom: 35px;">
+                    <p style="font-size: 17px; line-height: 1.8; color: var(--text-dark); margin: 0;">
+                        🌱 A special moment of the event was the launch of <strong>youth initiatives</strong> by the Human Rights Department, aimed at developing a new generation of human rights advocates. Inspiring addresses by the DC and SSP Mithi reinforced the role of youth as agents of change.
+                    </p>
+                </div>
+
+                <!-- Panel Discussion -->
+                <div class="panel-discussion" style="margin-bottom: 40px;">
+                    <h4 style="color: var(--primary-green); font-size: 20px; font-weight: 700; margin-bottom: 25px;">
+                        🗣️ Panel Discussion | Voices That Matter
+                    </h4>
+                    <p style="font-size: 16px; line-height: 1.8; color: var(--text-dark); margin-bottom: 15px;">
+                        The thought-provoking panel included:
+                    </p>
+                    <div class="row">
+                        <div class="col-md-4">
+                            <div style="background: rgba(76, 175, 80, 0.05); padding: 15px; border-radius: 8px; margin-bottom: 10px; text-align: center;">
+                                <p style="margin: 0; font-size: 15px;"><strong>Mr. Munsif Lashari</strong><br><span style="color: var(--primary-green);">CEO, Max Green SDO</span></p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div style="background: rgba(76, 175, 80, 0.05); padding: 15px; border-radius: 8px; margin-bottom: 10px; text-align: center;">
+                                <p style="margin: 0; font-size: 15px;"><strong>Mr. Bharu Mal Amrani</strong><br><span style="color: var(--primary-green);">Writer</span></p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div style="background: rgba(76, 175, 80, 0.05); padding: 15px; border-radius: 8px; margin-bottom: 10px; text-align: center;">
+                                <p style="margin: 0; font-size: 15px;"><strong>Ms. Kamla Bheel</strong><br><span style="color: var(--primary-green);">Vice Chairperson, District Council Tharparkar</span></p>
+                            </div>
+                        </div>
+                    </div>
+                    <p style="font-size: 16px; line-height: 1.8; color: var(--text-dark); margin-top: 15px; text-align: center;">
+                        Skillfully moderated by <strong>Ms. Nazia Naz</strong>
+                    </p>
+                </div>
+
+                <!-- Event Conclusion -->
+                <div class="event-conclusion" style="background: linear-gradient(135deg, rgba(244, 67, 54, 0.1), rgba(233, 30, 99, 0.05)); padding: 30px; border-radius: 15px; margin-bottom: 35px;">
+                    <p style="font-size: 17px; line-height: 1.8; color: var(--text-dark); margin-bottom: 15px;">
+                        🤲 Honorable Minister <strong>Mr. Rajvir Singh Sodha Sahib</strong>, along with <strong>Mr. Munsif Lashari (CEO)</strong>, <strong>Mr. Hamza Khalid Arain (Program Manager)</strong>, and team members, also visited the skill development and education stalls, appreciating efforts to transform lives through learning and skills.
+                    </p>
+                    <p style="font-size: 17px; line-height: 1.8; color: var(--text-dark); margin: 0;">
+                        🎭 The event concluded with students' powerful speeches and a moving tableau on child rights, reminding us that every child deserves protection, education, and a future full of promise.
+                    </p>
+                </div>
+
+                <!-- Commitment Message -->
+                <div class="commitment-message" style="text-align: center; padding: 30px; background: linear-gradient(135deg, rgba(33, 150, 243, 0.1), rgba(21, 101, 192, 0.05)); border-radius: 15px;">
+                    <p style="font-size: 20px; color: #1976D2; font-weight: 700; line-height: 1.6; margin: 0;">
+                        Together, we reaffirm our commitment — to human dignity, to equality, and to ensuring that no voice in Tharparkar goes unheard.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Meaningful Exchange Meeting -->
+    <section class="meaningful-exchange-section" id="partners" style="background: linear-gradient(135deg, rgba(76, 175, 80, 0.1), rgba(46, 125, 50, 0.05)); padding: 80px 0;">
+        <div class="container">
+            <div class="section-title text-center">
+                <div class="subtitle" style="color: var(--primary-green);">Partnership & Collaboration</div>
+                <h2>A Meaningful Exchange for a <span style="color: var(--primary-green);">Brighter Tomorrow</span> 🌟</h2>
+                <p style="color: #666; font-size: 18px; margin-top: 15px; max-width: 800px; margin-left: auto; margin-right: auto;">
+                    Strengthening partnerships to transform communities through education
+                </p>
+            </div>
+
+            <div class="meeting-content" style="background: white; border-radius: 20px; box-shadow: 0 15px 40px rgba(76, 175, 80, 0.15); padding: 60px; margin-top: 50px;">
+                <!-- Meeting Introduction -->
+                <div class="meeting-intro" style="margin-bottom: 40px;">
+                    <p style="font-size: 18px; line-height: 1.8; color: var(--text-dark); margin-bottom: 20px;">
+                        Today, <strong>CEO Max Green Skill Development Organisation, Mr. Munsif Lashari</strong>, along with <strong>Project Manager, Mr. Hamza Khalid</strong>, visited the <strong>ASP (SPCS), IG Prisons Office Karachi, Mr. Bilawal Kumbhar</strong>.
+                    </p>
+                </div>
+
+
+                <!-- Meeting Details -->
+                <div class="meeting-details" style="background: linear-gradient(135deg, rgba(33, 150, 243, 0.1), rgba(21, 101, 192, 0.05)); padding: 35px; border-radius: 15px; border-left: 5px solid #1976D2; margin-bottom: 40px;">
+                    <p style="font-size: 17px; line-height: 1.8; color: var(--text-dark); margin-bottom: 15px;">
+                        During this warm and insightful meeting, the Max Green team shared details about their ongoing <strong>Accelerated Learning Program (Non-Formal Education)</strong> being implemented in <strong>District Tharparkar and Umerkot</strong>.
+                    </p>
+                    <p style="font-size: 17px; line-height: 1.8; color: var(--text-dark); margin: 0;">
+                        They highlighted how the initiative is opening doors of education for out-of-school children, fostering hope, and transforming communities.
+                    </p>
+                </div>
+
+                <!-- Appreciation Message -->
+                <div class="appreciation-box" style="background: linear-gradient(135deg, rgba(255, 193, 7, 0.1), rgba(255, 152, 0, 0.05)); padding: 30px; border-radius: 15px; margin-bottom: 40px; text-align: center;">
+                    <p style="font-size: 18px; color: #F57C00; font-weight: 600; margin: 0;">
+                        ✨ Mr. Bilawal Kumbhar appreciated and acknowledged the commendable efforts of Max Green Skill Development Organisation, recognizing its commitment to uplifting disadvantaged areas through education.
+                    </p>
+                </div>
+
+                <!-- Closing Message -->
+                <div class="closing-message" style="background: linear-gradient(135deg, rgba(76, 175, 80, 0.1), rgba(46, 125, 50, 0.05)); padding: 35px; border-radius: 15px; text-align: center; margin-bottom: 30px;">
+                    <p style="font-size: 18px; line-height: 1.8; color: var(--text-dark); margin-bottom: 15px; font-weight: 500;">
+                        Moments like these strengthen the mission, deepen partnerships, and inspire us to continue serving with dedication and purpose. ❤️📘
+                    </p>
+                    <p style="font-size: 20px; color: var(--primary-green); font-weight: 700; margin: 0;">
+                        Together, we move towards a more educated and empowered Sindh.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="features-section" id="contact" style="background: var(--gray-light);">
+        <div class="container">
+            <div class="section-title">
+                <div class="subtitle">Get In Touch</div>
+                <h2>Contact <span>Max Green</span></h2>
+                <p>Reach out to us for more information about our programs and partnerships</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="feature-card">
+                        <div class="icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h4>Visit Us</h4>
+                        <p>123 Green Street, Eco City, EC 12345</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="feature-card">
+                        <div class="icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <h4>Call Us</h4>
+                        <p>+92 333 3900728</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="feature-card">
+                        <div class="icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h4>Email Us</h4>
+                        <p>maxgreensdi9@gmail.com</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mt-5">
+                <div class="col-lg-8 mx-auto">
+                    <div class="feature-card">
+                        <h3 class="text-center mb-4">Send Us a Message</h3>
+                        <form id="contactForm">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <input type="text" class="form-control" placeholder="Your Name" required style="padding: 15px; border-radius: 10px; border: 1px solid var(--gray-medium);">
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <input type="email" class="form-control" placeholder="Your Email" required style="padding: 15px; border-radius: 10px; border: 1px solid var(--gray-medium);">
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <input type="text" class="form-control" placeholder="Subject" required style="padding: 15px; border-radius: 10px; border: 1px solid var(--gray-medium);">
+                            </div>
+                            <div class="mb-3">
+                                <textarea class="form-control" rows="5" placeholder="Your Message" required style="padding: 15px; border-radius: 10px; border: 1px solid var(--gray-medium);"></textarea>
+                            </div>
+                            <div class="text-center">
+                                <button type="submit" class="btn-primary">Send Message</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Apply Now Section -->
+    <section class="milestone-banner" id="apply" style="background: linear-gradient(135deg, var(--accent-purple) 0%, #9C27B0 100%);">
+        <div class="container">
+            <h3 style="margin-bottom: 15px; font-weight: 700;">Ready to Make a Difference? 🚀</h3>
+            <p style="font-size: 18px; margin-bottom: 15px; max-width: 800px; margin-left: auto; margin-right: auto;">Join Max Green Skill Development Organization today and become part of the green revolution. Whether you want to learn new skills, volunteer, or partner with us, we have opportunities for everyone.</p>
+            <p style="font-size: 16px; margin-bottom: 10px;">Apply now for our upcoming courses, volunteer programs, or partnership opportunities.</p>
+            <a href="#contact" class="btn-primary" style="margin-top: 15px; background-color: var(--white); color: var(--accent-purple);">Apply Now</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6">
+                    <div class="footer-widget">
+                        <div class="footer-logo">
+                            <div class="footer-logo-icon">
+                                <i class="fas fa-leaf"></i>
+                            </div>
+                            <div class="footer-logo-text">
+                                MAX<span>GREEN</span>
+                            </div>
+                        </div>
+                        <p class="footer-about">Max Green Skill Development Organization is committed to building a sustainable future through comprehensive green skill training and community empowerment.</p>
+                        <div class="footer-social">
+                            <a href="#" class="mr-3"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="mr-3"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="mr-3"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="mr-3"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6">
+                    <div class="footer-widget">
+                        <h3>Quick Links</h3>
+                        <div class="footer-links">
+                            <ul>
+                                <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
+                                <li><a href="#about"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                                <li><a href="#events"><i class="fas fa-chevron-right"></i> Events</a></li>
+                                <li><a href="#courses"><i class="fas fa-chevron-right"></i> Courses</a></li>
+                                <li><a href="#contact"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-widget">
+                        <h3>Our Programs</h3>
+                        <div class="footer-links">
+                            <ul>
+                                <li><a href="#courses"><i class="fas fa-chevron-right"></i> Renewable Energy</a></li>
+                                <li><a href="#courses"><i class="fas fa-chevron-right"></i> Sustainable Agriculture</a></li>
+                                <li><a href="#courses"><i class="fas fa-chevron-right"></i> Green Construction</a></li>
+                                <li><a href="#courses"><i class="fas fa-chevron-right"></i> Environmental Conservation</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-widget">
+                        <h3>Contact</h3>
+                        <div class="footer-contact">
+                            <p style="font-weight: 600; margin-bottom: 10px;">Sir Munsif Lashari</p>
+                            <p><i class="fas fa-phone-alt"></i> +92 333 3900728</p>
+                            <p><i class="fas fa-phone-alt"></i> +92 370 3926106</p>
+                            <p><i class="fas fa-envelope"></i> maxgreensdi9@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2026 Max Green Skill Development Organization. All rights reserved.</p>
+                <div style="margin-top: 20px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.1);">
+                    <p style="font-size: 14px; margin-bottom: 10px;"><strong>Making Professional Websites - Contact Us</strong></p>
+                    <p style="font-size: 13px; margin-bottom: 5px;">Powered by <strong>Junaid Ul Haque Sheikh</strong> - MERN Full Stack Developer</p>
+                    <p style="font-size: 13px; margin-bottom: 5px;"><i class="fab fa-whatsapp"></i> WhatsApp Support:</p>
+                    <p style="font-size: 12px; line-height: 1.8;">
+                        +92 335 9033554 | +92 334 3046525 | +92 332 3605926 | +92 332 0213589 | +92 337 2135310 | +92 336 8068664
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Embedded JavaScript -->
+    <script>
+        $(document).ready(function() {
+            // Mobile menu toggle
+            $('.menu-toggle').click(function() {
+                $('.main-menu').toggleClass('active');
+                $(this).find('i').toggleClass('fa-bars fa-times');
+            });
+            
+            // Close mobile menu when clicking on a link
+            $('.main-menu a').click(function() {
+                if ($(window).width() <= 991) {
+                    $('.main-menu').removeClass('active');
+                    $('.menu-toggle i').removeClass('fa-times').addClass('fa-bars');
+                }
+            });
+            
+            // Smooth scrolling for anchor links
+            $('a[href*="#"]').not('[href="#"]').not('[href="#0"]').click(function(event) {
+                if (location.pathname.replace(/^\//, '') === this.pathname.replace(/^\//, '') && location.hostname === this.hostname) {
+                    var target = $(this.hash);
+                    target = target.length ? target : $('[name=' + this.hash.slice(1) + ']');
+                    if (target.length) {
+                        event.preventDefault();
+                        $('html, body').animate({
+                            scrollTop: target.offset().top - 80
+                        }, 1000);
+                    }
+                }
+            });
+            
+            // Add active class to current menu item
+            $(window).scroll(function() {
+                var scrollPosition = $(window).scrollTop();
+                
+                // Add shadow to header on scroll
+                if (scrollPosition > 50) {
+                    $('header').addClass('header-scrolled');
+                } else {
+                    $('header').removeClass('header-scrolled');
+                }
+                
+                // Update active menu item based on scroll position
+                $('section').each(function() {
+                    var sectionTop = $(this).offset().top - 100;
+                    var sectionBottom = sectionTop + $(this).outerHeight();
+                    var sectionId = $(this).attr('id');
+                    
+                    if (scrollPosition >= sectionTop && scrollPosition < sectionBottom) {
+                        $('.main-menu a').removeClass('active');
+                        $('.main-menu a[href="#' + sectionId + '"]').addClass('active');
+                    }
+                });
+            });
+            
+            // Contact form submission
+            $('#contactForm').submit(function(e) {
+                e.preventDefault();
+                var form = $(this);
+                var submitBtn = form.find('button[type="submit"]');
+                var originalText = submitBtn.text();
+                
+                // Show loading state
+                submitBtn.html('<i class="fas fa-spinner fa-spin"></i> Sending...');
+                submitBtn.prop('disabled', true);
+                
+                // Simulate form submission
+                setTimeout(function() {
+                    // Show success message
+                    alert('Thank you for your message! We will get back to you soon.');
+                    form[0].reset();
+                    
+                    // Reset button
+                    submitBtn.text(originalText);
+                    submitBtn.prop('disabled', false);
+                }, 1500);
+            });
+            
+            // Animate feature cards on scroll
+            function animateOnScroll() {
+                $('.feature-card').each(function() {
+                    var elementPosition = $(this).offset().top;
+                    var screenPosition = $(window).scrollTop() + $(window).height() * 0.8;
+                    
+                    if (elementPosition < screenPosition) {
+                        $(this).addClass('animated');
+                    }
+                });
+            }
+            
+            // Run on load and scroll
+            animateOnScroll();
+            $(window).scroll(animateOnScroll);
+        });
+    </script>
+</body>
+</html>

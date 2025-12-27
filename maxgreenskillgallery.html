@@ -1,0 +1,582 @@
+<!doctype html>
+<html class="no-js" lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title>Photo Gallery - Max Green Skill Development Organization</title>
+    <meta name="description" content="Explore our journey through photos - Max Green Skill Development Organization">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="shortcut icon" type="image/x-icon" href="https://img.icons8.com/color/96/000000/leaf.png">
+
+    <!-- CSS Links -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .page-header {
+            background: linear-gradient(135deg, rgba(76, 175, 80, 0.9), rgba(46, 125, 50, 0.9)), url('https://images.unsplash.com/photo-1492684223066-81342ee5ff30?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 140px 0 100px;
+            text-align: center;
+        }
+
+        .page-header h1 {
+            font-size: 52px;
+            font-weight: 800;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .page-header p {
+            font-size: 20px;
+            margin-bottom: 15px;
+            opacity: 0.95;
+        }
+
+        .gallery-section {
+            padding: 80px 0;
+            background: var(--bg-light);
+        }
+
+        .gallery-filters {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .filter-btn {
+            background: white;
+            border: 2px solid var(--primary-green);
+            color: var(--primary-green);
+            padding: 10px 25px;
+            margin: 5px;
+            border-radius: 25px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: var(--primary-green);
+            color: white;
+        }
+
+        .gallery-item {
+            margin-bottom: 30px;
+            overflow: hidden;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            position: relative;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+            color: white;
+            padding: 20px;
+            transform: translateY(100%);
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            transform: translateY(0);
+        }
+
+        .gallery-title {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+
+        .gallery-category {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        .upload-section {
+            background: white;
+            padding: 60px 0;
+        }
+
+        .upload-box {
+            background: linear-gradient(135deg, rgba(76, 175, 80, 0.05), rgba(46, 125, 50, 0.05));
+            border: 2px dashed var(--primary-green);
+            border-radius: 15px;
+            padding: 60px 30px;
+            text-align: center;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .upload-box:hover {
+            background: linear-gradient(135deg, rgba(76, 175, 80, 0.1), rgba(46, 125, 50, 0.1));
+            border-color: var(--primary-green-dark);
+        }
+
+        .upload-icon {
+            font-size: 60px;
+            color: var(--primary-green);
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header id="home">
+        <!-- Header Top -->
+        <div class="header-top">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 col-md-6">
+                        <div class="header-contact-info">
+                            <div class="header-contact">
+                                <i class="fas fa-phone-alt"></i>
+                                <span>+92 333 3900728</span>
+                            </div>
+                            <div class="header-contact">
+                                <i class="fas fa-envelope"></i>
+                                <span>maxgreensdi9@gmail.com</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-md-6">
+                        <div class="header-social-icon-list">
+                            <ul>
+                                <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                                <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                                <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+                                <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+                                <li><a href="#"><i class="fab fa-youtube"></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Header Bottom -->
+        <div class="header-bottom">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-3 col-md-6 col-6">
+                        <div class="logo">
+                            <div class="logo-icon">
+                                <i class="fas fa-leaf"></i>
+                            </div>
+                            <div class="logo-text">
+                                MAX<span>GREEN</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-9 col-md-6 col-6 text-right">
+                        <nav class="main-menu">
+                            <ul>
+                                <li><a href="index.html">Home</a></li>
+                                <li><a href="AboutUs.html">About Us</a></li>
+                                <li><a href="Events.html">Events</a></li>
+                                <li><a href="GreenCourses.html">Green Courses</a></li>
+                                <li><a href="institute.html">Institute</a></li>
+                                <li><a href="beautician.html">Beautician</a></li>
+                                <li><a href="BBSHRRDB.html">BBSHRRDB</a></li>
+                                <li><a href="maxgreenskillgallery.html" class="active">Gallery</a></li>
+                                <li><a href="OurTeam.html">Our Team</a></li>
+                                <li><a href="Partners.html">Partners</a></li>
+                                <li><a href="Contact.html">Contact</a></li>
+                                <li><a href="ApplyNow.html" class="btn-apply">Apply Now</a></li>
+                            </ul>
+                        </nav>
+                        <div class="menu-toggle d-md-none">
+                            <i class="fas fa-bars"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="subtitle">
+                <i class="fas fa-camera"></i> Our Journey in Pictures
+            </div>
+            <h1>Photo Gallery</h1>
+            <p>Capturing moments of education, empowerment, and community transformation</p>
+            <div class="breadcrumb-nav" style="background: rgba(255, 255, 255, 0.1); padding: 15px 30px; border-radius: 30px; display: inline-block; margin-top: 20px;">
+                <a href="index.html" style="color: white; text-decoration: none;"><i class="fas fa-home"></i> Home</a>
+                <span style="color: white; margin: 0 10px;">/</span>
+                <span style="color: white;">Gallery</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Filters -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="section-title text-center">
+                <div class="subtitle">Explore Our Work</div>
+                <h2>Max Green <span>Memories</span></h2>
+                <p style="max-width: 700px; margin: 20px auto; font-size: 17px;">
+                    Browse through our collection of photos showcasing our educational programs, community events, and impact stories
+                </p>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">All Photos</button>
+                <button class="filter-btn" data-filter="education">Education Programs</button>
+                <button class="filter-btn" data-filter="events">Events & Ceremonies</button>
+                <button class="filter-btn" data-filter="training">Skill Training</button>
+                <button class="filter-btn" data-filter="community">Community Impact</button>
+            </div>
+
+            <!-- Photo Gallery Grid -->
+            <div class="row">
+                <!-- Max Green Skill Development Institute Courses -->
+                <div class="col-lg-4 col-md-6 gallery-item-wrapper" data-category="training">
+                    <div class="gallery-item">
+                        <img src="https://scontent.fkhi16-1.fna.fbcdn.net/v/t1.6435-9/79846616_104298717750348_1486202905122832384_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=833d8c&_nc_ohc=mefHH0GgqgQQ7kNvwFeg9GB&_nc_oc=Adk0VpnQurTzmU_O5arTW2bMRdnVnjQR1841EPBcJFKTc1anhWm-twPkElyHsTVqb8w&_nc_zt=23&_nc_ht=scontent.fkhi16-1.fna&_nc_gid=KuKWu5KFnADDUSyXWezC0g&oh=00_Afm7pDaewhQ2Lhw21HB27aYzARzqxeS8IXMHnKbnajrtEg&oe=6977163B" alt="Max Green Courses - BBSHRRDB Registered">
+                        <div class="gallery-overlay">
+                            <div class="gallery-title">Technical Courses with Certificate</div>
+                            <div class="gallery-category"><i class="fas fa-tag"></i> Training</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 gallery-item-wrapper" data-category="training">
+                    <div class="gallery-item">
+                        <img src="https://scontent.fkhi16-1.fna.fbcdn.net/v/t1.6435-9/80614846_103831997797020_156306057608560640_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=833d8c&_nc_ohc=ortUqCu4u_MQ7kNvwG9pOiS&_nc_oc=AdlZlpTjHL5nRhR5zLI4Pl2_GmFZ17H-KAXIv_wtAggtJONj4CZtHkrtXuxApCnhLFQ&_nc_zt=23&_nc_ht=scontent.fkhi16-1.fna&_nc_gid=c6Fdeqv5pPa8UtKN6FXnxw&oh=00_AflW0-qLptSCSe-09qbmlPEzFyPwUQpOqV38HNWyImA7Cg&oe=6977315A" alt="Admission Open - Max Green Institute">
+                        <div class="gallery-overlay">
+                            <div class="gallery-title">Admission Open - BBSHRRDB Registered</div>
+                            <div class="gallery-category"><i class="fas fa-tag"></i> Training</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 gallery-item-wrapper" data-category="training">
+                    <div class="gallery-item">
+                        <img src="https://scontent.fkhi16-2.fna.fbcdn.net/v/t1.6435-9/80588446_105769140936639_1049077738079518720_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=833d8c&_nc_ohc=WKi70VsjXowQ7kNvwHqnTl7&_nc_oc=AdnPDxDQUnMLtHSE_E_ihTElFoAthgw8SsNzCmFqKfmMC6c-b7TsMyDmY5MuUARl0Fw&_nc_zt=23&_nc_ht=scontent.fkhi16-2.fna&_nc_gid=orLE8kxS5J529zPQVdJpXw&oh=00_AfkVCmDUChuZ5_Zm3Dy6OPxg3DFe-KMoys8LEMcuLYEb7A&oe=6977270C" alt="Max Green Institute Programs">
+                        <div class="gallery-overlay">
+                            <div class="gallery-title">Max Green Institute Programs</div>
+                            <div class="gallery-category"><i class="fas fa-tag"></i> Training</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Phase 12 Computer Classes Photos -->
+                <div class="col-lg-4 col-md-6 gallery-item-wrapper" data-category="training">
+                    <div class="gallery-item">
+                        <img src="https://scontent.fkhi16-2.fna.fbcdn.net/v/t1.6435-9/81132131_102726344574252_4956744468377108480_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=833d8c&_nc_ohc=lWFJMwoZm2IQ7kNvwEy4uwz&_nc_oc=AdkZRnbh4Ey6QAeZ-UtcK6_Ox1Du1lxpfC2nHGqY2k6qm240GmYz0WfdlIopIm5opWw&_nc_zt=23&_nc_ht=scontent.fkhi16-2.fna&_nc_gid=zpGayR1HHdORk35Gd2werA&oh=00_Aflvwuayu-S95aNnbylROC3vvHhkQY7-XkZeNalyYD9U9A&oe=6976E7F2" alt="Phase 12 Computer Classes">
+                        <div class="gallery-overlay">
+                            <div class="gallery-title">Phase 12 Computer Classes</div>
+                            <div class="gallery-category"><i class="fas fa-tag"></i> Training</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 gallery-item-wrapper" data-category="training">
+                    <div class="gallery-item">
+                        <img src="https://scontent.fkhi16-1.fna.fbcdn.net/v/t1.6435-9/79880080_102726384574248_5680809197806026752_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=833d8c&_nc_ohc=wS1LeWjNPhkQ7kNvwH4leZq&_nc_oc=AdnIKuJtqBJTBq1CVidK0JHc7WlJE9Xx8IxnvJ5xTt0-9XrQUYuZ_UFQwYje6n8a-iw&_nc_zt=23&_nc_ht=scontent.fkhi16-1.fna&_nc_gid=TPKWHpVbW_ykhUWZSnZ6PA&oh=00_Afk5SaJjXfmwcVR7-LihlLqEMkH5s0E7aG31ARtOq2QIDg&oe=6976E02C" alt="Students Learning Computers">
+                        <div class="gallery-overlay">
+                            <div class="gallery-title">Students Learning Computers</div>
+                            <div class="gallery-category"><i class="fas fa-tag"></i> Training</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 gallery-item-wrapper" data-category="training">
+                    <div class="gallery-item">
+                        <img src="https://scontent.fkhi16-2.fna.fbcdn.net/v/t1.6435-9/79761687_102726464574240_9212530371168567296_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=833d8c&_nc_ohc=C5xKtV6jIAgQ7kNvwG_HFjX&_nc_oc=Adk_AFdWgQpPgTDH7HYyFWKLRFMjpIW2yNpJQ5MPoF_KpEbsQaG9NohLFujNcu3L8Bo&_nc_zt=23&_nc_ht=scontent.fkhi16-2.fna&_nc_gid=-xr1JRhpAPGY2UjSynhgwg&oh=00_AfkUe7EXB3N-fgpgB4Iv4G_9KD2KafHmz1HDTCn2tR8Isg&oe=6976E885" alt="Computer Training Center">
+                        <div class="gallery-overlay">
+                            <div class="gallery-title">Computer Training Center</div>
+                            <div class="gallery-category"><i class="fas fa-tag"></i> Training</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 gallery-item-wrapper" data-category="training">
+                    <div class="gallery-item">
+                        <img src="https://scontent.fkhi16-2.fna.fbcdn.net/v/t1.6435-9/80106277_103167041196849_4303896988274917376_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=127cfc&_nc_ohc=j4TRfo8iVR8Q7kNvwE0S7d8&_nc_oc=AdkSECUfJLgScjXLAfWDK9QJatW3YikwoMuMvqk3uFwe8Ylf_--oZcEcNCxXwWednD8&_nc_zt=23&_nc_ht=scontent.fkhi16-2.fna&_nc_gid=UrwZ_ZcxU9MCKPhFSTNLJA&oh=00_Afke5CH4OI1xJFKu2Bu4xnJFGgMdaeZYbBAg6F0wpyEVlQ&oe=697707F5" alt="Beautician Training Program">
+                        <div class="gallery-overlay">
+                            <div class="gallery-title">Professional Beautician Training</div>
+                            <div class="gallery-category"><i class="fas fa-tag"></i> Training</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Educational Events Photos -->
+                <div class="col-lg-4 col-md-6 gallery-item-wrapper" data-category="events">
+                    <div class="gallery-item">
+                        <img src="https://scontent.fkhi16-1.fna.fbcdn.net/v/t39.30808-6/605209708_1250065420512116_205397114004640501_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=127cfc&_nc_ohc=slO4ubcFDOYQ7kNvwEa5PeH&_nc_oc=AdlmwLrHV6m21BC_jTzuUqGVcLIFB2n7AODCBkQiXjYnh_1B61WmAM95mrrEWr7SYBg&_nc_zt=23&_nc_ht=scontent.fkhi16-1.fna&_nc_gid=b5hgl0oJ_XcrgiTwLA__Uw&oh=00_AfmIwC6m1SmLgo5nzPExc2JJXLieAZzDPdo2e4nvqXokwg&oe=69538889" alt="Final Examination Package A">
+                        <div class="gallery-overlay">
+                            <div class="gallery-title">Final Examination Package A</div>
+                            <div class="gallery-category"><i class="fas fa-tag"></i> Events</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 gallery-item-wrapper" data-category="education">
+                    <div class="gallery-item">
+                        <img src="https://scontent.fkhi16-2.fna.fbcdn.net/v/t39.30808-6/604850891_1250065513845440_7000067248844097638_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=127cfc&_nc_ohc=CK9wPYj67C4Q7kNvwF0isFv&_nc_oc=AdkMdikrjW7I9uIm7WfNgGUegCE0bjcc6UEbJry7K8BTrqPVNZlOAZkOvXwENKfoW4o&_nc_zt=23&_nc_ht=scontent.fkhi16-2.fna&_nc_gid=Zw13bHI_QJsw3fYVv0MZoQ&oh=00_AfkSlEIzr8Gc-LPIQWn0kQODYpAOA12G2aqED14vVc64Rg&oe=69536D06" alt="Examination Activities">
+                        <div class="gallery-overlay">
+                            <div class="gallery-title">Examination Activities</div>
+                            <div class="gallery-category"><i class="fas fa-tag"></i> Education</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 gallery-item-wrapper" data-category="education">
+                    <div class="gallery-item">
+                        <img src="https://scontent.fkhi16-1.fna.fbcdn.net/v/t39.30808-6/603924997_1250065263845465_1278515905221482522_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=127cfc&_nc_ohc=JCzaNb7wTC8Q7kNvwHeQBSm&_nc_oc=Adkyt0dHx5f65beF7e7e3594n6XuB3Yhba4sIb-BR4QxRI8WLj5y7GWarbzaP2Kn7BY&_nc_zt=23&_nc_ht=scontent.fkhi16-1.fna&_nc_gid=zvWZzvHJJr-sFA3xgeyXww&oh=00_AfmDn2R38Kd1TcnUxp5vqIh1Yq9NW4NaKQqhXXv5Ak_VGQ&oe=69536980" alt="Academic Assessment">
+                        <div class="gallery-overlay">
+                            <div class="gallery-title">Academic Assessment</div>
+                            <div class="gallery-category"><i class="fas fa-tag"></i> Education</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 gallery-item-wrapper" data-category="community">
+                    <div class="gallery-item">
+                        <img src="https://scontent.fkhi16-2.fna.fbcdn.net/v/t39.30808-6/605772322_1250065197178805_1624979542362222051_n.jpg?_nc_cat=111&ccb=1-7&_nc_sid=127cfc&_nc_ohc=z4W2ZqHa4fIQ7kNvwHETBh9&_nc_oc=Adnx0qOCYEl5TPN-l1H4zpBgcNzThzUZ6QXyuiNXp_H_9lHnZVYfEiL67SdvvPBU3CQ&_nc_zt=23&_nc_ht=scontent.fkhi16-2.fna&_nc_gid=_dKQOyzWC8-i2T9Ez9CMng&oh=00_AfkLpavh98YibAP6mrbYBpvM8-YTZN_c_5YdLS0jjEmGhg&oe=69538941" alt="Learning Outcomes">
+                        <div class="gallery-overlay">
+                            <div class="gallery-title">Learning Outcomes</div>
+                            <div class="gallery-category"><i class="fas fa-tag"></i> Community</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 gallery-item-wrapper" data-category="events">
+                    <div class="gallery-item">
+                        <img src="https://scontent.fkhi16-1.fna.fbcdn.net/v/t39.30808-6/605700375_1250065410512117_3221604286826406667_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=127cfc&_nc_ohc=47vFOHj4ZhoQ7kNvwE3vLIS&_nc_oc=AdnoR9l3EkE_T4icxJsgrjnj6EQ3DuXXzmxRyQp_VIThYHyefBGrUE9tKEK3i9phsds&_nc_zt=23&_nc_ht=scontent.fkhi16-1.fna&_nc_gid=8Au3LM8DWUf2qPiTgiBEWw&oh=00_Aflqhjrx6Vz5-eytePNhtZE17wJsoEl4Az7vJ95SzUwztQ&oe=69538DC1" alt="Student Success">
+                        <div class="gallery-overlay">
+                            <div class="gallery-title">Student Success</div>
+                            <div class="gallery-category"><i class="fas fa-tag"></i> Events</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 gallery-item-wrapper" data-category="community">
+                    <div class="gallery-item">
+                        <img src="https://scontent.fkhi16-2.fna.fbcdn.net/v/t39.30808-6/603928522_1250065423845449_5377523254116118466_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=127cfc&_nc_ohc=-YGtaoTMVecQ7kNvwE_kgFa&_nc_oc=AdkeB98VQcrh0JgQZxeqy7RpZgkfaF3ha9eq-sa2iQYFh_QtbmpvB2MctjjKj7wCWwU&_nc_zt=23&_nc_ht=scontent.fkhi16-2.fna&_nc_gid=egNJOdKjsrImA16mrBr6Ow&oh=00_AfmhOq3FxhVnhLOFEjzzfAxEzov7IpdXUE-TR_LfkFZ8WA&oe=6953902C" alt="Educational Impact">
+                        <div class="gallery-overlay">
+                            <div class="gallery-title">Educational Impact</div>
+                            <div class="gallery-category"><i class="fas fa-tag"></i> Community</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 gallery-item-wrapper" data-category="events">
+                    <div class="gallery-item">
+                        <img src="https://scontent.fkhi16-1.fna.fbcdn.net/v/t39.30808-6/604804740_1251650833686908_7154782956746971690_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=833d8c&_nc_ohc=f7kyHXH7fkoQ7kNvwFBJgY8&_nc_oc=Adl3GDZIyNfDjq1UWkva_JNN6CeGsuVwqzCtyuCV2-ptU8px9j2zq0_EiPr2rb4Fpfk&_nc_zt=23&_nc_ht=scontent.fkhi16-1.fna&_nc_gid=RQXUyLKT9gPJcghQmoIy-w&oh=00_AfkCMxOWD2sGXadefxnBGS-kIyECcGggZhAZRQ10NsO9Jw&oe=6955643F" alt="Max Green Community Event">
+                        <div class="gallery-overlay">
+                            <div class="gallery-title">Max Green Community Event</div>
+                            <div class="gallery-category"><i class="fas fa-tag"></i> Events</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upload Section -->
+    <section class="upload-section">
+        <div class="container">
+            <div class="section-title text-center">
+                <div class="subtitle">Share Your Moments</div>
+                <h2>Add Your <span>Photos</span></h2>
+                <p style="max-width: 700px; margin: 20px auto; font-size: 17px;">
+                    Have photos from Max Green events or programs? Share them with us!
+                </p>
+            </div>
+
+            <div class="row justify-content-center mt-5">
+                <div class="col-lg-8">
+                    <div class="upload-box">
+                        <div class="upload-icon">
+                            <i class="fas fa-cloud-upload-alt"></i>
+                        </div>
+                        <h4 style="color: var(--primary-green); font-weight: 700; margin-bottom: 15px;">
+                            Upload Your Photos
+                        </h4>
+                        <p style="color: var(--text-light); margin-bottom: 20px;">
+                            Click here or drag and drop your images
+                        </p>
+                        <input type="file" id="photoUpload" multiple accept="image/*" style="display: none;">
+                        <button onclick="document.getElementById('photoUpload').click()" class="btn-primary">
+                            <i class="fas fa-image"></i> Choose Photos
+                        </button>
+                        <p style="font-size: 13px; color: var(--text-light); margin-top: 15px;">
+                            Supported formats: JPG, PNG, GIF | Max size: 5MB per file
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="footer-widget">
+                        <div class="footer-logo">
+                            <div class="footer-logo-icon">
+                                <i class="fas fa-leaf"></i>
+                            </div>
+                            <div class="footer-logo-text">
+                                MAX<span>GREEN</span>
+                            </div>
+                        </div>
+                        <p class="footer-about">Established in 2010, MGSDO is dedicated to empowering communities through education, skill development, and social welfare initiatives across Pakistan.</p>
+                        <div class="footer-social">
+                            <a href="#" class="mr-3"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="mr-3"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="mr-3"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="mr-3"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <div class="footer-widget">
+                        <h3>Quick Links</h3>
+                        <div class="footer-links">
+                            <ul>
+                                <li><a href="AboutUs.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                                <li><a href="GreenCourses.html"><i class="fas fa-chevron-right"></i> Education Programs</a></li>
+                                <li><a href="institute.html"><i class="fas fa-chevron-right"></i> Skill Development</a></li>
+                                <li><a href="OurTeam.html"><i class="fas fa-chevron-right"></i> Our Team</a></li>
+                                <li><a href="Events.html"><i class="fas fa-chevron-right"></i> Events</a></li>
+                                <li><a href="Contact.html"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <div class="footer-widget">
+                        <h3>Our Programs</h3>
+                        <div class="footer-links">
+                            <ul>
+                                <li><a href="GreenCourses.html"><i class="fas fa-chevron-right"></i> Formal Education</a></li>
+                                <li><a href="GreenCourses.html"><i class="fas fa-chevron-right"></i> Non-Formal Education</a></li>
+                                <li><a href="GreenCourses.html"><i class="fas fa-chevron-right"></i> Curriculum</a></li>
+                                <li><a href="Events.html"><i class="fas fa-chevron-right"></i> Social Activities</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <div class="footer-widget">
+                        <h3>Address</h3>
+                        <div class="footer-contact">
+                            <p style="font-size: 14px; line-height: 1.8;"><i class="fas fa-map-marker-alt"></i> Shaheed Makhdoom Bilawal Society<br>Near Sachal Goth & Safoora Chowrangi<br>Ghazi Goth, Karachi, 75300<br>Sindh, Pakistan</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="footer-widget">
+                        <h3>Contact</h3>
+                        <div class="footer-contact">
+                            <p style="font-weight: 600; margin-bottom: 10px;">Sir Munsif Lashari</p>
+                            <p style="font-size: 14px;"><i class="fas fa-phone-alt"></i> +92 333 3900728</p>
+                            <p style="font-size: 14px;"><i class="fas fa-phone-alt"></i> +92 370 3926106</p>
+                            <p style="font-size: 14px;"><i class="fas fa-envelope"></i> maxgreensdi9@gmail.com</p>
+                            <p style="font-size: 14px;"><i class="fas fa-envelope"></i> info@maxgreenskills.org</p>
+                            <p style="font-size: 14px; margin-top: 15px;"><i class="fas fa-clock"></i> <strong>Office Hours:</strong><br>Monday – Saturday<br>8:00 AM – 2:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div style="margin-top: 30px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.1);">
+                <div class="row">
+                    <div class="col-md-12 text-center" style="margin-bottom: 15px;">
+                        <p style="font-size: 14px; color: rgba(255,255,255,0.8); margin: 0;"><strong>Registered & Certified With:</strong></p>
+                        <p style="font-size: 13px; color: rgba(255,255,255,0.7); margin: 5px 0;">
+                            STEVTA (2015) | Trade Testing Board (2015) | ACCP (2019) | FBR (2015) | SRB (2024)
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="copyright">
+                <p>&copy; 2026 Max Green Skill Development Organization (MGSDO). All Rights Reserved.</p>
+                <div style="margin-top: 20px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.1);">
+                    <p style="font-size: 14px; margin-bottom: 10px;"><strong>Making Professional Websites - Contact Us</strong></p>
+                    <p style="font-size: 13px; margin-bottom: 5px;">Powered by <strong>Junaid Ul Haque Sheikh</strong> - MERN Full Stack Developer</p>
+                    <p style="font-size: 13px; margin-bottom: 5px;"><i class="fab fa-whatsapp"></i> WhatsApp Support:</p>
+                    <p style="font-size: 12px; line-height: 1.8;">
+                        +92 335 9033554 | +92 334 3046525 | +92 332 3605926 | +92 332 0213589 | +92 337 2135310 | +92 336 8068664
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+
+    <script>
+        // Gallery filter functionality
+        $(document).ready(function() {
+            $('.filter-btn').click(function() {
+                $('.filter-btn').removeClass('active');
+                $(this).addClass('active');
+
+                var filterValue = $(this).attr('data-filter');
+
+                if(filterValue == 'all') {
+                    $('.gallery-item-wrapper').fadeIn();
+                } else {
+                    $('.gallery-item-wrapper').each(function() {
+                        if($(this).attr('data-category') == filterValue) {
+                            $(this).fadeIn();
+                        } else {
+                            $(this).fadeOut();
+                        }
+                    });
+                }
+            });
+
+            // Photo upload handler
+            $('#photoUpload').change(function() {
+                var files = this.files;
+                if(files.length > 0) {
+                    alert('Selected ' + files.length + ' photo(s). Upload functionality will be implemented.');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
